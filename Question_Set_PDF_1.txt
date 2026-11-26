@@ -1,0 +1,18 @@
+Question	Expected answer from the PDF
+What is the total project cost?	₹31.16 lakh
+What is the installed production capacity?	260 kg per day
+What is the annual production capacity?	78,000 kg
+How much is the promoter's contribution?	₹7.79 lakh (25%)
+What is the proposed term loan?	₹23.37 lakh
+What is the cash credit limit?	₹4.44 lakh
+What is the projected Year 3 revenue?	₹90.09 lakh
+What is the projected Year 3 net profit?	₹7.79 lakh
+What is the Year 5 projected revenue?	₹102.96 lakh
+What is the Year 5 projected net profit?	₹11.24 lakh
+What is the Year 3 break-even capacity utilisation?	45.9%
+What is the average DSCR?	1.99
+What is the estimated payback period?	3.3 years
+What is the term loan interest rate?	10.5% per annum
+
+These are all grounded in the Papad sample PDF. 
+NPCS

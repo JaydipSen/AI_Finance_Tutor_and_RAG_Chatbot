@@ -1,0 +1,3 @@
+conda activate financegpt
+
+cd /d E:\Gen_AI_for_Managers\FinanceGPT_AI_Finance_Tutor_and_RAG_Chatbot
